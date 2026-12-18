@@ -1,0 +1,299 @@
+/* Reset & Variables */
+*{
+  box-sizing; border-box;
+  margin: 0;(
+  padding: 0;  
+}
+:root {
+    --bag: #faf7f2
+    --surface: #ffffff;
+    --text: #2b211a
+    --muted: #6e5b4e
+    --accent: #7a4b2a
+    --accent-dark: #5c371d;
+}
+
+bidy {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", , sans-serif;
+    background-colour: var(--bg);
+    colour: var(--text);
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+    border-radius: 6px;
+} 
+
+.container {
+  width: min(1100px,92%);
+  margin: 0 auto;
+}
+
+/* Header & Shared Navigation (Flexbox) */
+.site-header {
+  background-color: var(--surface);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.nav-container {
+  .display: flex;
+  justify-content: space-between;
+  align-items: centre;
+  padding: 1rem 0;  
+}
+
+.logo {
+  font-size: 1.4rem;
+  font-weight: 700;
+  colour: var(--accent);
+  text-decoration: none;  
+}
+
+.main-nav ul {
+  list-style: none; 
+  display: flex;
+  gap: 1.5rem; 
+}
+
+.main-nav a {
+  text-decoration: none; 
+  colour: var(--text);
+  font-weight: 500;
+}
+
+.menu-toggle {
+  display: none;
+  background: none;
+  border: 1px solid var(--border);
+  font-size: 1 4rem; 
+  padding: 0.25rem 0.6rem;
+  border-radius: 4px;
+  cursor: pointer;
+  color: var(--text); 
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  background-color: var(--accent);
+  color: #fff; 
+  padding: 0.7rem 1.4rem;
+  border: none;
+  text-decoration: none; 
+  cursor: pointer;
+  margin-top: 1rem;
+}
+
+.btn:hover {
+  background-color: var(--accent-dark);  
+}
+
+.btn-outline {
+  background-color: transparent; 
+  color: var(--accent);
+  border: 2px solid var(--accent);
+}
+
+.btn-outline:hover {
+  background-color: var(--accent);  
+  color: #fff;
+}
+
+/* Hero Section (Flexbox) */
+.hero {
+  padding: 3.5rem 0;  
+}
+
+.hero-content {
+    display:flex;
+    align-items: center;
+    gap: 2.5rem;
+}
+
+.hero-text {
+  flex: 1;
+}
+
+.hero-text h1 { 
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.15; 
+  margin-bottom: 1rem; 
+}
+
+.hero-image {
+  flex: 1;
+}
+
+/* Card Grids (CSS Grid) */
+.features,
+.menu-section,
+.contact-section {
+  padding: 3rem 0;  
+}
+
+.features h2,
+.menu-section h1,
+.contact-section h2 {
+  margin-bottom: 0.5rem;  
+}
+
+.feature-grid,
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem
+  margin-top: 1.5rem;  
+}
+
+.card {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 1rem;  
+}
+
+.card img {
+  height: 180px;
+  width: 100%;
+  object-fit: cover; 
+  margin-bottom: 0.75rem; 
+}
+
+.card h3 {
+  margin-bottom: 0.25rem;  
+}
+
+.price {
+  color: var(--accent);
+  font-weight: 700; 
+  margin-bottom: 0.25rem; 
+}
+
+.hidden {
+  display: none;
+}
+
+/*Filter Button */
+.filter-buttons {
+  display: flex; 
+  gap: 0.75rem;
+  margin-top: 1rem;
+  flex-wrap: wrap; 
+}
+
+.filter-btn {
+  padding: 0.45rem 1rem;
+  border: 1px solid var(--accent);
+  background: transparent;
+  color: var(--accent);
+  border-radius: 20px;
+  cursor: pointer; 
+  font-weight: 600; 
+}
+
+.filter-btn.active,
+.filter-btn;:hover {
+  background-color: var(--accent) ; 
+  color: #fff; 
+}
+
+/* Contact Preview & Form */
+.contact-preview {
+  background-color: var(--surface); 
+  border-top: 1px solid var(--border);
+  padding: 3rem 0;
+  text-align: center; 
+}
+
+.contact-form {
+  max-width: 550px;
+  background-color: var(--border); 
+  padding: 1.5rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  margin-top: 1.5rem; 
+}
+
+.form-group {
+  margin-bottom: 1rem;  
+}
+
+.form-group label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.35rem;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 0.6rem;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  font: inherit;  
+}
+
+.form-feedback {
+  margin-top: 0.75rem;
+  font-weight: 600;  
+}
+
+.form-feedback.error {
+  color: #b42318; 
+}
+
+.form-feedback.success {
+  color: #067647;  
+}
+
+/* Footer */
+.site-header {
+  background-color: var(--text);
+  color: #fff;
+  text-align: center;
+  padding: 1.5rem 0;
+  margin-top: 2rem;  
+}
+
+/* Mobile Responsive Styles */
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: block;
+}
+
+.main-nav {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  background-color: var(--surface); 
+  border-bottom: 1px solid var(--surface); 
+  border-bottom: 1px solid var(--border);
+  padding: 1rem 4%;
+}
+
+.main-nav.open {
+  display: block;  
+}
+
+.main-nav ul {
+   display: block; 
+}
+
+.main-nav ul {
+  flex-direction: column; 
+  gap: 0.75rem; 
+}
+
+.hero-content {
+  flex-direction: column;
+  text-align: center;  
+ }
+}

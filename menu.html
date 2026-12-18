@@ -1,0 +1,87 @@
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vanessa's Cafe | Menu &amp; Order</title>
+    <link rel="stylesheet" href="style.css">
+ </head>
+ <body>
+    <header class="site-header">
+      <div class="container nav-container>
+        <a href="index.html" class="logo">Vanessa's Cafe</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+          &#9776;
+        </button>
+        <nav class="main-nav" id="mainNav">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html" class="active">Menu &amp; Order</a></li>
+          </ul> 
+        </nav>
+      </div>  
+    </header>
+
+    <main class="container">
+      <section class="menu-section">
+        <h1>Our Menu</h1>
+        <p>Filter by category to find your favourite drink or snack</p>
+        <div class="filter buttons" role="group" aria-label="Menu category filter">
+          <button class="filter-btn active" data-category="all">All</button>
+          <button class="filter-btn" data-category="coffee"></button>
+          <button class="filter-btn" data-category="pastry">Pastries</button>
+        </div> 
+
+        <div class="menu grid" id="menuGrid">
+          <article class="card menu-item" data-category="coffee">
+            <img src="https://image.unsplash.com/photo-1510591509098-f4fdc6d0ff04?auto=format&fit=crop&w=600&q=80" alt="A shot of dark espresso in a small white cup">
+            <h3>Espresso</h3>
+            <p class="price">GHS 50.00</p>
+            <p>Bold, rich double shot pulled fresh to order</p>
+          </article>
+          <article class="card menu-item" data category="coffee">
+            <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=600&q=80" alt="s warm latte seved in a ceramic mug">
+            <h3>Iced Brew</h3>
+            <p class="price">GHS 25.00</p>
+            <p>Chilled slow-steeped coffee served over ice.</p>
+          </article>
+          <article class="card menu-item" data-category="pastry">
+            <img src="https://images.unsplas.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=600&q=80" alt="Golden flaky butter croissants on a plate">
+            <h3>Chocolate Muffin</h3> 
+            <p class="price">GHS 30.00</p>
+            <p>Moist bakery muffin packed with dark chocolate chips.</p> 
+          </article> 
+        </div>
+      </section>
+
+      <section class="contact- section" id="contact">
+        <h2>Pre-order or Send a Message</h2>
+        <p>Have a question or want to reserve a batch of pastries? Use the form belw.</p>
+        
+        <form id="contact-section" id="contact">
+          <div class="form-group>
+            <label for="name">Full name</label>
+            <input type="text" id="name" name="name" placeholder="e.g. Adwoa Konadu" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Tell us how we can help..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn">Submit Message</button>
+          <p id="formFeedback" class="form-feedback" ari-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>&copy; 2026 Vanessa's Cafe. All rights reserved</p>
+      </div>    
+    </footer>
+
+      <script src="script.js"></script>
+ </body>
+ </html>
+
